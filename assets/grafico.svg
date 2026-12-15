@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="422" viewBox="0 0 820 422">
+<rect width="820" height="100%" fill="#10201d"/>
+<text x="28" y="36" font-family="monospace" font-size="20" fill="#f4e9c8">ARA 715 · grupos de log por frequência (15 linhas)</text>
+<text x="28" y="72" font-family="monospace" font-size="13" fill="#dfe8dd">api · timeout ao chamar pagamentos apos &lt;n&gt; pedido &lt;…</text>
+<rect x="28" y="76" width="420" height="16" rx="3" fill="#c0392b"/><text x="456" y="89" font-family="monospace" font-size="14" fill="#f4e9c8">×5</text>
+<text x="28" y="116" font-family="monospace" font-size="13" fill="#dfe8dd">worker · connection refused ao conectar em &lt;ip&gt;</text>
+<rect x="28" y="120" width="168" height="16" rx="3" fill="#c0392b"/><text x="204" y="133" font-family="monospace" font-size="14" fill="#f4e9c8">×2</text>
+<text x="28" y="160" font-family="monospace" font-size="13" fill="#dfe8dd">api · token expirado para usuario &lt;email&gt; token=***</text>
+<rect x="28" y="164" width="84" height="16" rx="3" fill="#c0392b"/><text x="120" y="177" font-family="monospace" font-size="14" fill="#f4e9c8">×1</text>
+<text x="28" y="204" font-family="monospace" font-size="13" fill="#dfe8dd">api · GET /saude &lt;n&gt; em &lt;n&gt;</text>
+<rect x="28" y="208" width="84" height="16" rx="3" fill="#2e7d6b"/><text x="120" y="221" font-family="monospace" font-size="14" fill="#f4e9c8">×1</text>
+<text x="28" y="248" font-family="monospace" font-size="13" fill="#dfe8dd">fila · fila de emails com &lt;n&gt; mensagens acumuladas</text>
+<rect x="28" y="252" width="84" height="16" rx="3" fill="#d4a017"/><text x="120" y="265" font-family="monospace" font-size="14" fill="#f4e9c8">×1</text>
+<text x="28" y="292" font-family="monospace" font-size="13" fill="#dfe8dd">api · GET /pedidos &lt;n&gt; em &lt;n&gt;</text>
+<rect x="28" y="296" width="84" height="16" rx="3" fill="#2e7d6b"/><text x="120" y="309" font-family="monospace" font-size="14" fill="#f4e9c8">×1</text>
+<text x="28" y="336" font-family="monospace" font-size="13" fill="#dfe8dd">worker · lote &lt;n&gt; concluido em &lt;n&gt;</text>
+<rect x="28" y="340" width="84" height="16" rx="3" fill="#2e7d6b"/><text x="120" y="353" font-family="monospace" font-size="14" fill="#f4e9c8">×1</text>
+<text x="28" y="380" font-family="monospace" font-size="13" fill="#dfe8dd">api · rate limit &lt;n&gt; do provedor de cep</text>
+<rect x="28" y="384" width="84" height="16" rx="3" fill="#d4a017"/><text x="120" y="397" font-family="monospace" font-size="14" fill="#f4e9c8">×1</text>
+</svg>
